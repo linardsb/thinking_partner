@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --app --no-src-dir --import-alias \"@/*\" --use-npm)",
+      "Bash(node --version:*)",
+      "Bash(npm:*)",
+      "Bash(/usr/local/bin/node:*)",
+      "Bash(/opt/homebrew/bin/node:*)",
+      "Bash(brew list:*)",
+      "Bash(/usr/local/Cellar/node/25.1.0_1/bin/node:*)",
+      "Bash(/usr/local/Cellar/node/25.1.0_1/bin/npm --version)",
+      "Bash(/usr/local/Cellar/node/25.1.0_1/bin/npx create-next-app@latest . --typescript --tailwind --app --no-src-dir --import-alias \"@/*\" --use-npm --yes)",
+      "Bash(npx create-next-app:*)",
+      "Bash(echo:*)",
+      "Bash(ln:*)",
+      "Bash(cat:*)",
+      "Bash(node test-api.js:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

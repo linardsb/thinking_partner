@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-text-primary: #2A3439;
+    --color-text-secondary: #6B7280;
+    --color-accent: #0D9488;
+    --color-accent-hover: #0f766e;
+    --color-border: #E5E7EB;
+
+    --space-xs: 8px;
+    --space-sm: 16px;
+    --space-md: 24px;
+    --space-lg: 32px;
+    --space-xl: 48px;
+
+    --radius-sm: 6px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Baskerville', Georgia, serif;
+    font-size: 16px;
+    font-weight: 300;
+    color: var(--color-text-primary);
+    line-height: 1.5;
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Raleway', Helvetica, sans-serif;
+    font-weight: 300;
+    line-height: 1.2;
+    color: var(--color-text-primary);
+  }
+
+  h1 { font-size: 32px; }
+  h2 { font-size: 28px; }
+  h3 { font-size: 24px; }
+  h4 { font-size: 20px; }
+  h5 { font-size: 18px; }
+  h6 { font-size: 18px; }
+
+  button {
+    font-family: 'Raleway', Helvetica, sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-accent text-white px-6 py-3 rounded-sm font-heading font-medium
+           transition-all duration-200 hover:bg-accent-hover hover:shadow-md
+           disabled:bg-gray-200 disabled:text-gray-400 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply bg-transparent border border-border-medium text-text-primary px-6 py-3
+           rounded-sm font-heading font-medium transition-all duration-200
+           hover:bg-gray-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-ghost {
+    @apply bg-transparent text-accent px-6 py-3 rounded-sm font-heading font-medium
+           transition-all duration-200 hover:bg-accent-extra-light;
+  }
+
+  .input-field {
+    @apply w-full h-11 px-4 py-3 border border-border-medium rounded-sm font-body
+           text-text-primary focus:border-accent focus:outline-none focus:ring-2
+           focus:ring-accent-extra-light disabled:bg-bg-tertiary disabled:cursor-not-allowed;
+  }
+
+  .textarea-field {
+    @apply w-full px-4 py-3 border border-border-medium rounded-sm font-body
+           text-text-primary resize-y focus:border-accent focus:outline-none
+           focus:ring-2 focus:ring-accent-extra-light;
+  }
+
+  .label {
+    @apply block font-heading text-sm font-medium text-text-primary mb-2;
+  }
+
+  .error-message {
+    @apply font-heading text-sm text-red-500 mt-2;
+  }
+
+  .card {
+    @apply bg-white border border-border-light rounded-md p-6 mb-6;
+  }
+
+  .card-interactive {
+    @apply card transition-all duration-200 hover:border-accent hover:shadow-md cursor-pointer;
+  }
+}
